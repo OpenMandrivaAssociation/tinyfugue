@@ -3,12 +3,12 @@
 %define pre b8
 %define fver 50%pre
 %define fname tf-%fver
-%define rel 0.%pre.5
+%define rel 0.%pre.6
 
 Summary: Flexible, screen-oriented MUD client, for use with any type of MUD
 Name: %{name}
 Version: %{version}
-Release: %mkrel %rel
+Release: %{rel}
 URL: https://tinyfugue.sourceforge.net/
 Source0: http://ftp.tcp.com/pub/mud/Clients/tinyfugue/%{fname}.tar.bz2
 License: GPLv2+
