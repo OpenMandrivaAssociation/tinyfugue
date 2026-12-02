@@ -82,17 +82,17 @@ rm -rf $RPM_BUILD_ROOT
 
 
 
-* Mon Jul 31 2006 Götz Waschk <waschk@mandriva.org> 5.0-0.b7.1mdv2007.0
+* Mon Jul 31 2006 GÃ¶tz Waschk <waschk@mandriva.org> 5.0-0.b7.1mdv2007.0
 - new version
 
-* Fri Mar 17 2006 Götz Waschk <waschk@mandriva.org> 5.0-0.b6.3mdk
+* Fri Mar 17 2006 GÃ¶tz Waschk <waschk@mandriva.org> 5.0-0.b6.3mdk
 - rebuild for new openssl
 
-* Thu Apr 28 2005 Götz Waschk <waschk@mandriva.org> 5.0-0.b6.2mdk
+* Thu Apr 28 2005 GÃ¶tz Waschk <waschk@mandriva.org> 5.0-0.b6.2mdk
 - hardcode the lib directory
 
-* Tue Apr 26 2005 Götz Waschk <waschk@mandriva.org> 5.0-0.b6.1mdk
+* Tue Apr 26 2005 GÃ¶tz Waschk <waschk@mandriva.org> 5.0-0.b6.1mdk
 - new version
 
-* Thu Jun 24 2004 Götz Waschk <waschk@linux-mandrake.com> 5.0-0.b4.1mdk
+* Thu Jun 24 2004 GÃ¶tz Waschk <waschk@linux-mandrake.com> 5.0-0.b4.1mdk
 - initial package
