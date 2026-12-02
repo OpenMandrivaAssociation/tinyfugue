@@ -19,7 +19,7 @@ BuildRequires:	automake
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
-BuildRequires: openssl-devel
+BuildRequires: pkgconfig(openssl)
 BuildRequires: termcap-devel
 
 %description
