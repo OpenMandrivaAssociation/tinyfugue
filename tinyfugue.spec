@@ -11,6 +11,7 @@ Version: %{version}
 Release: %{rel}
 URL: https://tinyfugue.sourceforge.net/
 Source0: http://ftp.tcp.com/pub/mud/Clients/tinyfugue/%{fname}.tar.bz2
+Patch0: tinyfugue-pcre.patch
 License: GPLv2+
 Group: Games/Adventure
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
@@ -20,7 +21,8 @@ BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires: pkgconfig(openssl)
-BuildRequires: termcap-devel
+BuildRequires: pkgconfig(ncurses)
+BuildRequires: pkgconfig(libpcre)
 
 %description
 TinyFugue, aka "tf", is a flexible, screen-oriented MUD client, for
@@ -29,8 +31,11 @@ powerful mud clients.
 
 %prep
 %setup -q -n %fname
+%patch 0 -p1
 
 %build
+# 5.0b8 is K&R C and relies on common symbols.
+export CFLAGS="%{optflags} -std=gnu89 -fcommon -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -Wno-error=return-type"
 %configure2_5x
 %make
 
